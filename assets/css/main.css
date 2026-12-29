@@ -14,7 +14,7 @@
 :root {
   /* Marca Joaco Avia — Avia-Brands › brands/joaco-avia */
   --default-font: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  --heading-font: "Archivo Black", "Inter", sans-serif;
+  --heading-font: "Inter", system-ui, sans-serif;
   --nav-font: "JetBrains Mono", ui-monospace, monospace;
 }
 
@@ -1503,5 +1503,15 @@ section,
 .project-swiper .swiper-pagination-bullet { background: #6f6f6f; opacity: 1; }
 .project-swiper .swiper-pagination-bullet-active { background: #FDCE28; }
 
-/* Marca Joaco Avia: nombre en Archivo Black inclinado con barra amarilla (solo estética) */
-.hero h2 { display:inline-block; transform: skewX(-10deg); transform-origin: left bottom; border-bottom: .12em solid var(--accent-color); padding-bottom: .04em; }
+/* Marca JOACO (Avia-Brands › brands/joaco-avia): firma, Inter y amarillo solo para lo importante */
+h1, h2, h3, h4, h5, h6 { font-weight: 600; letter-spacing: -.02em; }
+.hero:before { background: linear-gradient(90deg, rgba(10,10,10,.78), rgba(10,10,10,.42) 60%, rgba(10,10,10,.25)); z-index: 2; }
+.hero .container { z-index: 3; }
+.hero h2 { line-height: 1; }
+.hero h2 .hero-firma { position: static; width: min(440px, 78vw); height: auto; object-fit: contain; }
+.hero .hero-name { margin-top: 26px; font-weight: 600; color: #fff; }
+.hero .hero-subtitle, .hero p { font-size: 20px; }
+.hero p span { letter-spacing: 0; border-bottom: 0; color: var(--accent-color); }
+.section-title h2:before, .section-title h2::after { display: none; }
+.section-title h2 { padding-bottom: 0; }
+.project-tag { background: transparent; color: #8F8F8F; padding: 0; font-weight: 500; font-size: .85rem; }
