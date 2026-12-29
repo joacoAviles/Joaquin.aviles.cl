@@ -1,0 +1,27 @@
+/* Portada joaquin.aviles.cl, propuesta «Firma». Marca: Avia-Brands/brands/joaco-avia */
+html{scroll-behavior:smooth}
+[data-cat][hidden]{display:none}
+@font-face{font-family:bi;src:url(../fonts/iconos.woff2) format("woff2");font-display:block}
+body{margin:0;background:#0a0a0a}
+a{color:inherit;text-decoration:none}a:hover{color:#fdce28}
+.pg{--p:clamp(20px,5vw,88px);font-family:Inter,system-ui,sans-serif;background:#0a0a0a;color:#ededed;overflow-x:clip}
+.pg *{box-sizing:border-box}.pg i{font-family:bi;font-style:normal;line-height:1}
+.pg :focus-visible{outline:2px solid #fdce28;outline-offset:4px}
+.d{font-family:"Archivo Black",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.02em;transform:skewX(-10deg);transform-origin:0 100%}
+.m{font-family:"JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.14em}
+.k{font-family:"Permanent Marker",cursive}
+.bar{background:#fdce28;transform:skewX(-10deg)}
+.ph{display:block;filter:saturate(1.18) contrast(1.04)}
+.tm{background:linear-gradient(rgba(10,10,10,.42),rgba(10,10,10,.42)),url(../img/firma/topo-oro.svg) center/cover}
+.flt[aria-pressed=true]{color:#ededed!important;border-bottom-color:#fdce28!important}
+.fld{width:100%;background:#0f0f0f;border:1px solid #6b6b6b;border-radius:0;color:#ededed;font:400 17px Inter,sans-serif;padding:16px 18px;min-height:58px}
+.fld::placeholder{color:#a3a3a3;opacity:1}.fld:focus{border-color:#fdce28;outline:0}
+.cta:hover{background:#fff!important;color:#0a0a0a!important}
+.trk{scrollbar-width:none}.trk::-webkit-scrollbar{display:none}.trk article{scroll-snap-align:start}
+.trk article>img{height:auto}
+.trk article{flex:0 0 min(74vw,1240px)}
+.sg{animation:sg 1.5s cubic-bezier(.5,0,.2,1)}@keyframes sg{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.sc{background:linear-gradient(0deg,#0a0a0a,transparent 15%),linear-gradient(180deg,rgba(10,10,10,.6),transparent 17%),linear-gradient(90deg,rgba(10,10,10,.86),rgba(10,10,10,.62) 30%,transparent 56%)}
+@media(prefers-reduced-motion:reduce){.sg{animation:none}}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)!important}.lnk{gap:15px!important;font-size:13px!important;letter-spacing:.03em!important}.flt{font-size:14px!important;letter-spacing:.03em!important}.tm{background:linear-gradient(rgba(10,10,10,.62),rgba(10,10,10,.62)),url(../img/firma/topo-oro.svg) center/cover}.hero{min-height:0!important}.hp{height:640px!important;object-position:43% 0!important}.sc{height:640px!important;background:linear-gradient(0deg,#0a0a0a,transparent 24%),linear-gradient(180deg,rgba(10,10,10,.72),rgba(10,10,10,.3) 42%,transparent 60%)}.sg{width:84%!important;margin-bottom:352px!important}.htx{padding-top:14px!important}.trk article{flex-basis:86vw}.trk article>img{aspect-ratio:1/1!important}.cp{flex-direction:column!important;align-items:flex-start!important;gap:14px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
